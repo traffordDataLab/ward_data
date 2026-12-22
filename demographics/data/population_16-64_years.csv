@@ -1,43 +1,43 @@
 area_code,area_name,indicator,period,measure,unit,value
-E05015239,Altrincham,Population aged 16-64 years,2022-06-30,Percentage,Persons,64.1
-E05015240,Ashton upon Mersey,Population aged 16-64 years,2022-06-30,Percentage,Persons,59.5
-E05015241,Bowdon,Population aged 16-64 years,2022-06-30,Percentage,Persons,55.5
-E05015242,Broadheath,Population aged 16-64 years,2022-06-30,Percentage,Persons,61.1
-E05015243,Brooklands,Population aged 16-64 years,2022-06-30,Percentage,Persons,57.6
-E05015244,Bucklow-St Martins,Population aged 16-64 years,2022-06-30,Percentage,Persons,60.4
-E05015245,Davyhulme,Population aged 16-64 years,2022-06-30,Percentage,Persons,59.5
-E05015246,Flixton,Population aged 16-64 years,2022-06-30,Percentage,Persons,59.2
-E05015247,Gorse Hill & Cornbrook,Population aged 16-64 years,2022-06-30,Percentage,Persons,73
-E05015248,Hale,Population aged 16-64 years,2022-06-30,Percentage,Persons,61.6
-E05015249,Hale Barns & Timperley South,Population aged 16-64 years,2022-06-30,Percentage,Persons,54.2
-E05015250,Longford,Population aged 16-64 years,2022-06-30,Percentage,Persons,64.2
-E05015251,Lostock & Barton,Population aged 16-64 years,2022-06-30,Percentage,Persons,62
-E05015252,Manor,Population aged 16-64 years,2022-06-30,Percentage,Persons,60.3
-E05015253,Old Trafford,Population aged 16-64 years,2022-06-30,Percentage,Persons,67.7
-E05015254,Sale Central,Population aged 16-64 years,2022-06-30,Percentage,Persons,63.4
-E05015255,Sale Moor,Population aged 16-64 years,2022-06-30,Percentage,Persons,60.5
-E05015256,Stretford & Humphrey Park,Population aged 16-64 years,2022-06-30,Percentage,Persons,64.1
-E05015257,Timperley Central,Population aged 16-64 years,2022-06-30,Percentage,Persons,58
-E05015258,Timperley North,Population aged 16-64 years,2022-06-30,Percentage,Persons,60
-E05015259,Urmston,Population aged 16-64 years,2022-06-30,Percentage,Persons,61.9
-E05015239,Altrincham,Population aged 16-64 years,2022-06-30,Count,Persons,7029
-E05015240,Ashton upon Mersey,Population aged 16-64 years,2022-06-30,Count,Persons,6176
-E05015241,Bowdon,Population aged 16-64 years,2022-06-30,Count,Persons,6068
-E05015242,Broadheath,Population aged 16-64 years,2022-06-30,Count,Persons,7999
-E05015243,Brooklands,Population aged 16-64 years,2022-06-30,Count,Persons,6041
-E05015244,Bucklow-St Martins,Population aged 16-64 years,2022-06-30,Count,Persons,6125
-E05015245,Davyhulme,Population aged 16-64 years,2022-06-30,Count,Persons,7005
-E05015246,Flixton,Population aged 16-64 years,2022-06-30,Count,Persons,6587
-E05015247,Gorse Hill & Cornbrook,Population aged 16-64 years,2022-06-30,Count,Persons,8805
-E05015248,Hale,Population aged 16-64 years,2022-06-30,Count,Persons,6839
-E05015249,Hale Barns & Timperley South,Population aged 16-64 years,2022-06-30,Count,Persons,5575
-E05015250,Longford,Population aged 16-64 years,2022-06-30,Count,Persons,6846
-E05015251,Lostock & Barton,Population aged 16-64 years,2022-06-30,Count,Persons,7013
-E05015252,Manor,Population aged 16-64 years,2022-06-30,Count,Persons,6891
-E05015253,Old Trafford,Population aged 16-64 years,2022-06-30,Count,Persons,8575
-E05015254,Sale Central,Population aged 16-64 years,2022-06-30,Count,Persons,6579
-E05015255,Sale Moor,Population aged 16-64 years,2022-06-30,Count,Persons,6991
-E05015256,Stretford & Humphrey Park,Population aged 16-64 years,2022-06-30,Count,Persons,7800
-E05015257,Timperley Central,Population aged 16-64 years,2022-06-30,Count,Persons,6579
-E05015258,Timperley North,Population aged 16-64 years,2022-06-30,Count,Persons,7028
-E05015259,Urmston,Population aged 16-64 years,2022-06-30,Count,Persons,6607
+E05015239,Altrincham,Population aged 16-64 years,2025-06-30,Percentage,Persons,65.4
+E05015240,Ashton upon Mersey,Population aged 16-64 years,2025-06-30,Percentage,Persons,58.9
+E05015241,Bowdon,Population aged 16-64 years,2025-06-30,Percentage,Persons,55.1
+E05015242,Broadheath,Population aged 16-64 years,2025-06-30,Percentage,Persons,61.9
+E05015243,Brooklands,Population aged 16-64 years,2025-06-30,Percentage,Persons,57.8
+E05015244,Bucklow-St Martins,Population aged 16-64 years,2025-06-30,Percentage,Persons,60.5
+E05015245,Davyhulme,Population aged 16-64 years,2025-06-30,Percentage,Persons,58.6
+E05015246,Flixton,Population aged 16-64 years,2025-06-30,Percentage,Persons,58.6
+E05015247,Gorse Hill & Cornbrook,Population aged 16-64 years,2025-06-30,Percentage,Persons,74
+E05015248,Hale,Population aged 16-64 years,2025-06-30,Percentage,Persons,61.3
+E05015249,Hale Barns & Timperley South,Population aged 16-64 years,2025-06-30,Percentage,Persons,54.4
+E05015250,Longford,Population aged 16-64 years,2025-06-30,Percentage,Persons,64.8
+E05015251,Lostock & Barton,Population aged 16-64 years,2025-06-30,Percentage,Persons,61
+E05015252,Manor,Population aged 16-64 years,2025-06-30,Percentage,Persons,59.6
+E05015253,Old Trafford,Population aged 16-64 years,2025-06-30,Percentage,Persons,68.8
+E05015254,Sale Central,Population aged 16-64 years,2025-06-30,Percentage,Persons,63.5
+E05015255,Sale Moor,Population aged 16-64 years,2025-06-30,Percentage,Persons,60.5
+E05015256,Stretford & Humphrey Park,Population aged 16-64 years,2025-06-30,Percentage,Persons,64.4
+E05015257,Timperley Central,Population aged 16-64 years,2025-06-30,Percentage,Persons,58.2
+E05015258,Timperley North,Population aged 16-64 years,2025-06-30,Percentage,Persons,59.4
+E05015259,Urmston,Population aged 16-64 years,2025-06-30,Percentage,Persons,61.4
+E05015239,Altrincham,Population aged 16-64 years,2025-06-30,Count,Persons,7552
+E05015240,Ashton upon Mersey,Population aged 16-64 years,2025-06-30,Count,Persons,6200
+E05015241,Bowdon,Population aged 16-64 years,2025-06-30,Count,Persons,5935
+E05015242,Broadheath,Population aged 16-64 years,2025-06-30,Count,Persons,7986
+E05015243,Brooklands,Population aged 16-64 years,2025-06-30,Count,Persons,6098
+E05015244,Bucklow-St Martins,Population aged 16-64 years,2025-06-30,Count,Persons,6699
+E05015245,Davyhulme,Population aged 16-64 years,2025-06-30,Count,Persons,6954
+E05015246,Flixton,Population aged 16-64 years,2025-06-30,Count,Persons,6499
+E05015247,Gorse Hill & Cornbrook,Population aged 16-64 years,2025-06-30,Count,Persons,9883
+E05015248,Hale,Population aged 16-64 years,2025-06-30,Count,Persons,6760
+E05015249,Hale Barns & Timperley South,Population aged 16-64 years,2025-06-30,Count,Persons,5565
+E05015250,Longford,Population aged 16-64 years,2025-06-30,Count,Persons,7302
+E05015251,Lostock & Barton,Population aged 16-64 years,2025-06-30,Count,Persons,6842
+E05015252,Manor,Population aged 16-64 years,2025-06-30,Count,Persons,6996
+E05015253,Old Trafford,Population aged 16-64 years,2025-06-30,Count,Persons,8924
+E05015254,Sale Central,Population aged 16-64 years,2025-06-30,Count,Persons,6641
+E05015255,Sale Moor,Population aged 16-64 years,2025-06-30,Count,Persons,7112
+E05015256,Stretford & Humphrey Park,Population aged 16-64 years,2025-06-30,Count,Persons,7956
+E05015257,Timperley Central,Population aged 16-64 years,2025-06-30,Count,Persons,6720
+E05015258,Timperley North,Population aged 16-64 years,2025-06-30,Count,Persons,7077
+E05015259,Urmston,Population aged 16-64 years,2025-06-30,Count,Persons,6640

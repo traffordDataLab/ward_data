@@ -1,20 +1,16 @@
-# Demographics: Total resident population, 2022 #
+# Demographics: Total resident population, 2025 #
 
-# Source: Mid-year estimates 2022. Ward-level population estimates (official statistics in development
-# URL: https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/wardlevelmidyearpopulationestimatesexperimental
+# Source: Mid-year estimates 2025. Ward-level population estimates (official statistics in development
+# URL: https://www.nomisweb.co.uk
 # Licence: Open Government Licence
 
-library(httr) ; library(readxl) ; library(tidyverse)
-
-tmp <- tempfile(fileext = ".xlsx")
+library(tidyverse)
 
 
-GET(url = "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/wardlevelmidyearpopulationestimatesexperimental/mid2021andmid2022/sapewardstablefinal.xlsx",
-    write_disk(tmp))
-
-df <- read_xlsx(tmp, sheet = 8, skip = 3) %>%
-  filter(`LAD 2023 Code` == "E08000009") %>%
-  mutate(period = as.Date("2022-06-30"), "Ward", indicator= "Total resident population", measure = "Count", unit = "Persons") %>%
-  select(area_code = `Ward 2023 Code`, area_name = `Ward 2023 Name`, indicator, period, measure, unit, value = Total)
+df <- read_csv("https://www.nomisweb.co.uk/api/v01/dataset/NM_2014_1.data.csv?geography=767563058...767563078&date=latest&gender=0&c_age=200&measures=20100") %>%
+  select(area_code = GEOGRAPHY_CODE, area_name = GEOGRAPHY_NAME, date = DATE_CODE, value = OBS_VALUE) %>%
+  mutate(area_name = gsub(" \\(Trafford\\)", "", area_name)) %>%
+  mutate(period = paste0(date,"-06-30"), indicator= "Total resident population", measure = "Count", unit = "Persons") %>%
+  select(area_code, area_name, indicator, period, measure, unit, value)
 
 write_csv(df, "../data/total_resident_population.csv")
